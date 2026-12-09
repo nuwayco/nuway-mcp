@@ -1,0 +1,19 @@
+{
+  "name": "nuway-mcp",
+  "version": "1.0.0",
+  "description": "NUWAY MCP server for AI assistants that only run local (stdio) servers. Bridges to https://ai.nuway.co/mcp with your company API key.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "nuway-mcp": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  }
+}
