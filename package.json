@@ -15,5 +15,10 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuwayco/nuway-mcp.git"
+  },
+  "homepage": "https://github.com/nuwayco/nuway-mcp#readme"
 }

@@ -82,7 +82,7 @@ Needs Node.js 18 or newer. In `claude_desktop_config.json`:
   "mcpServers": {
     "nuway": {
       "command": "npx",
-      "args": ["-y", "gitlab:arpa_group/nuway-mcp"],
+      "args": ["-y", "github:nuwayco/nuway-mcp"],
       "env": { "NUWAY_API_KEY": "nwk_your_key" }
     }
   }
