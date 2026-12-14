@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.nuway/nuway",
+  "title": "NUWAY",
+  "description": "AI receptionist for calls, chat, SMS and email: leads, conversations, meetings, AI training.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nuway.co",
+  "repository": {
+    "url": "https://github.com/nuwayco/nuway-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ai.nuway.co/mcp",
+      "headers": [
+        {
+          "name": "X-API-KEY",
+          "description": "NUWAY company API key (starts with nwk_), from app.nuway.co/api",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
