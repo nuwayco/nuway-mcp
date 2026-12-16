@@ -1,5 +1,7 @@
 # NUWAY MCP
 
+[![mcptry](https://mcptry.com/badge/co.nuway/nuway)](https://mcptry.com/servers/co.nuway/nuway)
+
 Connect AI assistants (Claude, Cursor, VS Code Copilot, ChatGPT agents, n8n and any other
 [Model Context Protocol](https://modelcontextprotocol.io) client) to your NUWAY account.
 The assistant can talk to your AI workers, read conversations, leads and meetings, and
