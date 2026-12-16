@@ -3,8 +3,17 @@
   "name": "co.nuway/nuway",
   "title": "NUWAY",
   "description": "AI receptionist for calls, chat, SMS and email: leads, conversations, meetings, AI training.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://nuway.co",
+  "icons": [
+    {
+      "src": "https://storage.googleapis.com/nuway-public-assets/ghl/nuway-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "800x800"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/nuwayco/nuway-mcp",
     "source": "github"
